@@ -31,7 +31,7 @@ I'm an electrical and electronics engineering student. I like working close to t
 ## What I work with
 
 <table>
-  <tr><td><b>Languages</b></td><td>C, C++, Python, MATLAB, GDScript</td></tr>
+  <tr><td><b>Languages</b></td><td>C, C++, Python</td></tr>
   <tr><td><b>Embedded</b></td><td>ESP32-S3, STM32, FreeRTOS, LVGL, PSPSDK</td></tr>
   <tr><td><b>Hardware</b></td><td>KiCad, LTspice</td></tr>
   <tr><td><b>Desktop</b></td><td>Arch-based Linux, KDE Plasma. Older setups: <a href="https://github.com/Gokhawk/Arch-Hyprland-Setup2">Hyprland</a>, <a href="https://github.com/Gokhawk/Arch-i3-Setup">i3 on Arch</a>, <a href="https://github.com/Gokhawk/My-Debian-i3-Setup">i3 on Debian</a></td></tr>
