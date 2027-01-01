@@ -26,7 +26,7 @@ I'm an electrical and electronics engineering student. I like working close to t
 
 **[PSP SaveSync](https://github.com/Gokhawk/psp-savesync)** syncs save data between a real PSP and PPSSPP. It compares contents instead of dates, because the PSP clock is often wrong, and makes a backup before every write. `Python`
 
-**[Persona 3 FES for PSP](https://github.com/Gokhawk/p3fes-psp-port)** is a port of the PS2 game that I'm still working on. When it is stable, I'll release a converter that needs your own copy of the game. No download yet.
+**[Persona 3 FES for PSP](https://github.com/Gokhawk/p3-psp-converter)** is a native port of the PS2 game, now in beta. It comes as a converter that builds the PSP version from your own disc image (USA). [Download](https://github.com/Gokhawk/p3-psp-converter/releases/latest)
 
 ## What I work with
 
